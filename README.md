@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Upender 👋
 
-<!--
-**upenderbattu/upenderbattu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform & Site Reliability Engineer with 10+ years running production systems:
+7 years as an SRE at Yahoo (100,000+ systems), and now building the AWS and
+Kubernetes platform for Volkswagen Group's autonomous driving program.
 
-Here are some ideas to get you started:
+**What I work on**
+- Kubernetes / EKS platforms: Karpenter, Argo CD, Istio, Terraform
+- Observability: Prometheus, Grafana, OpenSearch, Fluent Bit, OpenTelemetry
+- Reliability: SLOs, incident response, automation with guardrails
+- AI for SRE: agents that help with operations, safely
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- 🔧 [eks-upgrade-agent](#) — AI agent that prepares EKS upgrades: pre-checks, compatibility, PRs for human review
+- 🩺 [k8s-incident-assistant](#) — read-only MCP server + agent that diagnoses failing services, with an evaluation set
+- 🚀 [llm-inference-on-k8s](#) — vLLM on GPU nodes with DCGM metrics, KEDA autoscaling and SLOs
+
+**Writing**
+- [I Thought I Understood Kubernetes Services. I Was Wrong.](#)
+- [Shipping logs from many EKS clusters to Amazon OpenSearch](#)
+- [The reverse proxy that worked for three weeks](#)
+
+📫 [LinkedIn](#) · [Website](#)
