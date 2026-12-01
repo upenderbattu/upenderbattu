@@ -11,9 +11,9 @@ Kubernetes platform for Volkswagen Group's autonomous driving program.
 - AI for SRE: agents that help with operations, safely
 
 **Projects**
+- 🏃 [arc-on-eks](https://github.com/upenderbattu/arc-on-eks) — self-hosted GitHub Actions runners on EKS: ephemeral, scaled to zero, with the fork-PR isolation model written down and tested
+- 🩺 [k8s-triage-mcp](https://github.com/upenderbattu/k8s-triage-mcp) — read-only MCP server that lets Claude diagnose failing Kubernetes workloads, with a calibrated evaluation set
 - 🔧 **eks-upgrade-agent** (coming soon) — AI agent that prepares EKS upgrades: pre-checks, compatibility, PRs for human review
-- 🩺 [k8s-triage-mcp](https://github.com/upenderbattu/sre-agent-lab) — read-only MCP server that lets Claude diagnose failing Kubernetes workloads, with a calibrated evaluation set
-- 🚀 **llm-inference-on-k8s** (coming soon) — vLLM on GPU nodes with DCGM metrics, KEDA autoscaling and SLOs
 
 **Writing**
 - [I Built an AI Agent That Can’t Break My Kubernetes Cluster. Grading It Was the Hard Part.](https://medium.com/@upenderrbattu/i-built-an-ai-agent-that-cant-break-my-kubernetes-cluster-grading-it-was-the-hard-part-84093b24a5c4)
