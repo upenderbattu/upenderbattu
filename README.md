@@ -12,7 +12,7 @@ Kubernetes platform for Volkswagen Group's autonomous driving program.
 
 **Projects**
 - 🏃 [arc-on-eks](https://github.com/upenderbattu/arc-on-eks) — self-hosted GitHub Actions runners on EKS: ephemeral, scaled to zero, with the fork-PR isolation model written down and tested
-- 🩺 [k8s-triage-mcp](https://github.com/upenderbattu/sre-agent-lab) — read-only MCP server that lets Claude diagnose failing Kubernetes workloads, with a calibrated evaluation set
+- 🩺 [k8s-triage-mcp](https://github.com/upenderbattu/k8s-triage-mcp) — read-only MCP server that lets Claude diagnose failing Kubernetes workloads, with a calibrated evaluation set
 - 🔧 **eks-upgrade-agent** (coming soon) — AI agent that prepares EKS upgrades: pre-checks, compatibility, PRs for human review
 
 **Writing**
