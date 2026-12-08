@@ -21,4 +21,4 @@ Kubernetes platform for Volkswagen Group's autonomous driving program.
 - [The Reverse Proxy That Worked for Three Weeks](https://medium.com/@upenderrbattu/the-reverse-proxy-that-worked-for-three-weeks-ddc9bb41eeb9)
 - [I Thought I Understood Kubernetes Services](https://medium.com/@upenderrbattu/i-thought-i-understood-kubernetes-services-2312fe6b4308)
 
-📫 [LinkedIn](https://www.linkedin.com/in/upender-reddy-battu) · [Medium](https://medium.com/@upenderrbattu)
+🌐 [upenderbattu.com](https://upenderbattu.com) · 📫 [LinkedIn](https://www.linkedin.com/in/upender-reddy-battu) · [Medium](https://medium.com/@upenderrbattu)
