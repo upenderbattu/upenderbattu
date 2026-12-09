@@ -1,7 +1,7 @@
 # Hi, I'm Upender 👋
 
 Platform & Site Reliability Engineer with 10+ years running production systems:
-7 years as an SRE at Yahoo (100,000+ systems), and now building the AWS and
+7 years as an SRE at Yahoo running infrastructure at large scale, and now building the AWS and
 Kubernetes platform for Volkswagen Group's autonomous driving program.
 
 **What I work on**
